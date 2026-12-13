@@ -10,8 +10,6 @@ modular tcp and udp proxy core built around CrossLoom/1.
 
 `go` `proxy` `CrossLoom/1`
 
-</div>
+[crossloom](https://github.com/crossloom/crossloom) - core, transports, inbounds, inspector api
 
-| repository | role |
-| --- | --- |
-| [crossloom](https://github.com/crossloom/crossloom) | Go core, CrossLoom/1 protocol (Noise IKhfs), TLS/WS/QUIC transports, SOCKS/HTTP/TUN inbounds, Inspector gRPC/REST API |
+</div>
